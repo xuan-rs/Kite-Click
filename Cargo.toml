@@ -1,0 +1,7 @@
+[package]
+name = "Kite-Click"
+version = "27.0.0-alpha.1"
+edition = "2024"
+
+[dependencies]
+sagui = "0.5.2"
